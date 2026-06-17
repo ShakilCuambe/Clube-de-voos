@@ -8,7 +8,7 @@ class NotificationManager:
         self.smtp_server = "smtp.gmail.com"  # Substitua pelo servidor SMTP do seu email
         self.smtp_port = 587  # Porta SMTP para TLS
         self.email = "xdeadblues@gmail.com"  # Seu endereço de email
-        self.password = "wveg afbf pyim oqkv"  # Sua senha ou token de aplicativo
+        self.password = "SENHA"  # Sua senha ou token de aplicativo
 
     def send_email(self, recipient_email, subject, body):
         print("Enviando email...")
